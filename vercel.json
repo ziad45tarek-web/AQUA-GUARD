@@ -1,0 +1,6 @@
+{
+  "functions": { "api/weather.js": { "maxDuration": 15 } },
+  "headers": [
+    { "source": "/api/(.*)", "headers": [{ "key": "Cache-Control", "value": "s-maxage=600, stale-while-revalidate=300" }] }
+  ]
+}
